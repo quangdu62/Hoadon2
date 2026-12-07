@@ -683,6 +683,10 @@
                 <label>Số seri sạc</label>
                 <input type="text" id="in_serisac" value="DRT00011629GB0003001260811D06705" oninput="syncAll()">
             </div>
+	    <div class="form-group">
+    <label>Số seri pin</label>
+    <input type="text" id="in_seripin" value="" placeholder="Nhập số seri pin..." oninput="syncAll()">
+</div>
 
             <div class="section-tag">4. Thanh toán & Ghi chú</div>
             <div class="form-group">
@@ -1102,7 +1106,7 @@
                         <tr><td style="text-align:center;">4</td><td>Sách hướng dẫn sử dụng đạt chuẩn</td><td style="text-align:center;">đạt chuẩn</td><td style="text-align:center;">1</td><td></td></tr>
                         <tr><td style="text-align:center;">5</td><td>Phiếu kiểm tra chất lượng xuất xưởng (COC)</td><td style="text-align:center;">đạt chuẩn</td><td style="text-align:center;">1</td><td></td></tr>
                         <tr><td style="text-align:center;">6</td><td>Hóa đơn VAT</td><td style="text-align:center;">đạt chuẩn</td><td style="text-align:center;">1</td><td></td></tr>
-                        <tr><td style="text-align:center;">7</td><td>Pin theo xe (nếu có) mới 100% đang sử dụng tốt</td><td style="text-align:center;">CÓ</td><td style="text-align:center;">1</td><td></td></tr>
+                        <tr><td style="text-align:center;">7</td><td>Pin theo xe (nếu có) mới 100% đang sử dụng tốt</td><td style="text-align:center;">CÓ</td><td style="text-align:center;">1</td><td><span class="out_seripin" style="color: red;"></span></td></tr>
                         <tr><td style="text-align:center;">8</td><td>Ắc quy theo xe (nếu có) mới 100% đang sử dụng tốt</td><td style="text-align:center;">KHÔNG</td><td style="text-align:center;">5</td><td></td></tr>
                         <tr><td style="text-align:center;">9</td><td>Số seri sạc</td><td style="text-align:center;">đạt chuẩn</td><td style="text-align:center;">1</td><td><span class="out_serisac" style="color: red;"></span></td></tr>
                     </tbody>
@@ -1458,7 +1462,7 @@ Xe máy Quang Vinh 5</p>
                         <tr><td style="text-align:center;">4</td><td>Sách hướng dẫn sử dụng đạt chuẩn</td><td style="text-align:center;">đạt chuẩn</td><td style="text-align:center;">1</td><td></td></tr>
                         <tr><td style="text-align:center;">5</td><td>Phiếu kiểm tra chất lượng xuất xưởng (COC)</td><td style="text-align:center;">đạt chuẩn</td><td style="text-align:center;">1</td><td></td></tr>
                         <tr><td style="text-align:center;">6</td><td>Hóa đơn VAT</td><td style="text-align:center;">đạt chuẩn</td><td style="text-align:center;">1</td><td></td></tr>
-                        <tr><td style="text-align:center;">7</td><td>Pin theo xe (nếu có) mới 100% đang sử dụng tốt</td><td style="text-align:center;">CÓ</td><td style="text-align:center;">1</td><td></td></tr>
+                        <tr><td style="text-align:center;">7</td><td>Pin theo xe (nếu có) mới 100% đang sử dụng tốt</td><td style="text-align:center;">CÓ</td><td style="text-align:center;">1</td><td><span class="out_seripin" style="color: red;"></span></td></tr>
                         <tr><td style="text-align:center;">8</td><td>Ắc quy theo xe (nếu có) mới 100% đang sử dụng tốt</td><td style="text-align:center;">KHÔNG</td><td style="text-align:center;">5</td><td></td></tr>
                         <tr><td style="text-align:center;">9</td><td>Số seri sạc</td><td style="text-align:center;">đạt chuẩn</td><td style="text-align:center;">1</td><td><span class="out_serisac" style="color: red;"></span></td></tr>
                     </tbody>
@@ -2046,6 +2050,7 @@ document.addEventListener("visibilitychange", () => {
             setClassText('out_sk', document.getElementById('in_sk') ? document.getElementById('in_sk').value : '');
             setClassText('out_sm', document.getElementById('in_sm') ? document.getElementById('in_sm').value : '');
             setClassText('out_serisac', document.getElementById('in_serisac') ? document.getElementById('in_serisac').value : '');
+	    setClassText('out_seripin', document.getElementById('in_seripin') ? document.getElementById('in_seripin').value : '');
             setClassText('out_tongtien', document.getElementById('in_tongtien') ? document.getElementById('in_tongtien').value : '');
             setClassText('out_dathanhtoan', document.getElementById('in_dathanhtoan') ? document.getElementById('in_dathanhtoan').value : '');
             setClassText('out_conno', document.getElementById('in_conno') ? document.getElementById('in_conno').value : '');
